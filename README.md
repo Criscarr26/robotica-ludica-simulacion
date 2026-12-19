@@ -4,7 +4,7 @@
 
 ---
 
-**Estudiante:** Cristian Carrera — Matrícula [removed]  
+**Estudiante:** Cristian Carrera  
 **Institución:** Instituto Tecnológico de las Américas (ITLA)  
 **Programa:** Tecnólogo en Inteligencia Artificial  
 **Asignatura:** Robótica Inteligente  
