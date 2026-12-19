@@ -45,8 +45,8 @@ device construction.
 | Modeling tutorial | Elian Pérez, [Tutorial 6: Four-Wheel Robot — Webots](https://www.youtube.com/watch?v=4Q7-1Gg4zLY), February 13, 2021, Spanish |
 | Peer-reviewed study | Martins, Matejov, and Šuppa, [Moving robotics competitions virtual](https://doi.org/10.3389/frobt.2022.915322) (2022) |
 | Official SoccerSim code | [RoboCupJunior TC repository](https://github.com/RoboCupJuniorTC/rcj-soccersim) |
-| Documentation | [RCJ SoccerSim documentation](https://robocupjuniortc.github.io/rcj-soccersim/) |
-| Other references | [Webots](https://cyberbotics.com), [Open Roberta Lab](https://lab.open-roberta.org), [simulation rules](https://robocupjuniortc.github.io/soccer-rules-simulation/rules.html), and [Webots introduction in Spanish](https://www.youtube.com/watch?v=zdLL8uPx8L8) |
+| Documentation | [RCJ SoccerSim documentation](https://robocup-junior.github.io/rcj-soccersim/) |
+| Other references | [Webots](https://cyberbotics.com), [Open Roberta Lab](https://lab.open-roberta.org), [simulation rules](https://robocup-junior.github.io/soccer-rules-simulation/rules.html), and [Webots introduction in Spanish](https://www.youtube.com/watch?v=zdLL8uPx8L8) |
 
 **Why these two videos.** Each one covers a different half of the question. The tutorial builds the model: it defines
 the geometry of the body, mounts the wheel actuators and adds the sensors in the Webots scene tree. The championship
@@ -247,11 +247,11 @@ measurements remain claims reported by its source.
 - Cyberbotics Ltd. (2026). [Webots: Open-source robot simulator](https://cyberbotics.com).
 - GIRA (2023). [rcj-soccer-sim: RoboLiga Virtual version of RoboCupJunior soccer simulator](https://github.com/GIRA/rcj-soccer-sim).
 - Martins, F. N., Matejov, A., & Šuppa, M. (2022). “Moving robotics competitions virtual: The case study of RoboCupJunior Soccer Simulation (SoccerSim).” *Frontiers in Robotics and AI, 9*, 915322. [doi:10.3389/frobt.2022.915322](https://doi.org/10.3389/frobt.2022.915322).
-- Matejov, A., Šuppa, M., Sugiura, H., Martins, F. N., Dankel, M., & Jaiclin, M. (2021). [RCJ Soccer Sim documentation](https://robocupjuniortc.github.io/rcj-soccersim/).
+- Matejov, A., Šuppa, M., Sugiura, H., Martins, F. N., Dankel, M., & Jaiclin, M. (2021). [RCJ Soccer Sim documentation](https://robocup-junior.github.io/rcj-soccersim/).
 - Michel, O. (2004). “Cyberbotics Ltd. Webots™: Professional mobile robot simulation.” *International Journal of Advanced Robotic Systems, 1*(1), 39–42. [doi:10.5772/5618](https://doi.org/10.5772/5618).
 - Open Roberta (2026). [Open Roberta Lab](https://lab.open-roberta.org), Fraunhofer IAIS.
 - Pérez, E. (2021, February 13). [Tutorial 6: Four-wheel robot | Webots](https://www.youtube.com/watch?v=4Q7-1Gg4zLY) [Video]. YouTube.
-- RoboCupJunior Soccer Technical Committee (2021). [RoboCupJunior Soccer Simulation Rules](https://robocupjuniortc.github.io/soccer-rules-simulation/rules.html).
+- RoboCupJunior Soccer Technical Committee (2021). [RoboCupJunior Soccer Simulation Rules](https://robocup-junior.github.io/soccer-rules-simulation/rules.html).
 - RoboCupJunior Technical Committee (2021). [rcj-soccersim repository](https://github.com/RoboCupJuniorTC/rcj-soccersim).
 - RoboLiga Virtual (2023, July 28). [RoboLiga Virtual 2023 — Robot Soccer in Webots R2023a](https://www.youtube.com/watch?v=2mApsVk3mqA) [Video]. YouTube.
 - RoboLiga Virtual (2026). [Latin American Sumo, Robot Soccer, and Rescue championship](https://virtual.roboliga.ar/).
